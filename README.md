@@ -96,7 +96,3 @@ Kami menerima kontribusi dari komunitas terbuka untuk meningkatkan aplikasi ini.
 ## Lisensi
 
 [![GitHub license](https://img.shields.io/github/license/ikhsan3adi/sistem-perpustakaan-qr-code?style=for-the-badge)](https://github.com/ikhsan3adi/sistem-perpustakaan-qr-code/raw/main/LICENSE)
-
-## Authors
-
-- [@ikhsan3adi](https://www.github.com/ikhsan3adi)
